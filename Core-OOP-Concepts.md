@@ -2,6 +2,7 @@
 **Definition**
 
 A class is a blueprint or template that defines the structure and behavior of an object, essentially outlining the properties (variables) and actions (methods) that objects of that class will have, allowing you to create multiple similar objects with consistent characteristics by instantiating the class; essentially, a class acts like a design plan for creating objects with specific features and functionalities.
+
 An object is a fundamental building block that represents a real-world entity with specific characteristics (data, called attributes) and behaviors (functions, called methods), essentially acting as a self-contained unit with the ability to interact with other objects within a program; it is created as an instance of a class, which defines the blueprint for that type of object.
 
 **Resources & References**
