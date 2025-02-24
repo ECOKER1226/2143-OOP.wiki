@@ -6,6 +6,6 @@ An object is a fundamental building block that represents a real-world entity wi
 
 **Resources & References**
 
-(Brilliant)[https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.]
+[Brilliant](https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.)
 
-(Study)[https://study.com/academy/lesson/oop-object-oriented-programming-objects-classes-interfaces.html#:~:text=Object%2Doriented%20programming%2C%20or%20OOP,7:29]
+[Study](https://study.com/academy/lesson/oop-object-oriented-programming-objects-classes-interfaces.html#:~:text=Object%2Doriented%20programming%2C%20or%20OOP,7:29)
