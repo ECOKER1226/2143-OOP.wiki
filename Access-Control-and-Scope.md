@@ -11,4 +11,5 @@ a Friend refers to a function or another class that is granted special access to
 
 # Resources & References
 [toppr](https://www.toppr.com/guides/computer-science/introduction-to-c/data-types-variables-and-constants/access-modifiers/#:~:text=Access%20Modifiers%20(Access%20Specifiers)%20are,that%20are%20used%20in%20programs.)
+
 [Learn Microsoft](https://learn.microsoft.com/en-us/cpp/cpp/friend-cpp?view=msvc-170)
