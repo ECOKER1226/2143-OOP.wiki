@@ -39,6 +39,80 @@ public:
 };
 ```
 
+**Point3D**
+```
+class Point3D {
+private:
+    double x;
+    double y;
+    double z;
+    string color;
+public:
+    // Constructors
+    // again we only provided 2 constructors the default and then one for all values
+    Point3D();
+    Point3D(double , double , double ,string);
+
+    // Getters and Setters
+    // These methods are always necessary unless explicit instructions say to forget them.
+    double getX();
+    double getY();
+    double getZ();
+    string getColor();
+    void setX(double);
+    void setY(double);
+    void setZ(double);
+    void setColor(string);
+    // Methods gleaned from usage
+    void move2D(double, double);
+    void moveUp(double);
+};
+
+// Add two points together by adding each double data member.
+
+Point3D operator+(Point3D &rhs){
+    Point3D temp;
+    temp.x = x + rhs.x;
+    temp.y = y + rhs.y;
+    temp.z = z + rhs.z;
+    return temp;
+}
+
+// P1 = P1 + P3;
+```
+
+**Movie Class**
+```
+class Movie {
+private:
+    bool franchise;
+    bool trilogy;
+    int duration; // Duration in minutes
+    int year;
+    int budget;
+    string director;
+    string title;
+
+public:
+    // Constructors
+    // There were multiple constructor signatures in the usage, but implementing these two
+    Movie();
+    Movie(string , string , int , int);
+    Movie(string,string);
+
+
+    // Getters and Setters
+    bool getFranchise();
+    bool getTrilogy();
+    int getDuration();
+    int getYear();
+    int getBudget();
+    string getDirector();
+    string getTitle();
+    // Add setters below (I'm not typing them :)
+};
+```
+
 # Instance Variables
 ## Definition
 
