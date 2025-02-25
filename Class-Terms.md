@@ -39,7 +39,7 @@ public:
 };
 ```
 
-**Point3D**
+**Point3D Class**
 ```
 class Point3D {
 private:
