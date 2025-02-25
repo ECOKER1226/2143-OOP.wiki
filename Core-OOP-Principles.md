@@ -5,7 +5,7 @@ Polymorphism refers to changing the behavior of a class by overloading or overri
 
 ## Examples
 
-<img src="" width="120">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20200703160531/Polymorphism-in-CPP.png" width="120">
 
 # Inheritance
 ## Definition
