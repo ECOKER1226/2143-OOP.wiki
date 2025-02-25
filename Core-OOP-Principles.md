@@ -5,7 +5,7 @@ Polymorphism refers to changing the behavior of a class by overloading or overri
 
 ## Examples
 
-<img src="https://media.geeksforgeeks.org/wp-content/uploads/20200703160531/Polymorphism-in-CPP.png" width="240">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20200703160531/Polymorphism-in-CPP.png" width="480">
 
 # Inheritance
 ## Definition
@@ -14,7 +14,7 @@ Inheritance refers to defining a set of classes in a hierarchical manner so that
 
 ## Examples
 
-<img src="https://media.geeksforgeeks.org/wp-content/uploads/inheritance2.png" width="240">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/inheritance2.png" width="480">
 
 # Encapsulation
 ## Definition
@@ -23,7 +23,7 @@ Encapsulation refers to the packaging of data and methods together in the same c
 
 ## Examples
 
-<img src="https://media.geeksforgeeks.org/wp-content/uploads/20221207132325/ecapsulation_in_cpp.png" width="240">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20221207132325/ecapsulation_in_cpp.png" width="480">
 
 # Resources & References
 [GeeksforGeeks: Polymorphism, Inheritance, Encapsulation](https://www.geeksforgeeks.org/understanding-encapsulation-inheritance-polymorphism-abstraction-in-oops/)
