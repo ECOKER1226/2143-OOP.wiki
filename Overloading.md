@@ -1,15 +1,15 @@
 # Overloading
-**Definition**
+## Definition
 
 Overloading refers to the ability to define multiple methods with the same name within a class, but with different parameter lists (number or type of arguments), allowing the same method name to perform different operations depending on the input provided; essentially, it's a way to create flexibility by using the same method name for similar operations with varying parameters. 
 
 # Method Overloading
-**Definition**
+## Definition
 
 Method overloading refers to the ability to define multiple methods with the same name within a class, but with different parameter lists (number or types of arguments), allowing the same method name to perform different operations depending on the input data provided; essentially, it's a way to create multiple versions of a method with distinct signatures, enabling flexibility in how the method is used. 
 
 # Operator Overloading
-**Definition**
+## Definition
 
 Operator overloading is a feature that allows the same operator symbol to be used for multiple operations. It's a type of polymorphism, which means that different operators can have different implementations depending on their arguments. 
 
