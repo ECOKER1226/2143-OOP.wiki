@@ -1,4 +1,4 @@
-# Classes and Objects
+# Classes & Objects
 **Definition**
 
 A class is a blueprint or template that defines the structure and behavior of an object, essentially outlining the properties (variables) and actions (methods) that objects of that class will have, allowing you to create multiple similar objects with consistent characteristics by instantiating the class; essentially, a class acts like a design plan for creating objects with specific features and functionalities.
