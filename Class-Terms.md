@@ -5,6 +5,37 @@ A class is a blueprint or template that defines the structure and behavior of an
 
 An object is a fundamental building block that represents a real-world entity with specific characteristics (data, attributes) and behaviors (methods, functions), allowing it to perform actions and interact with other objects within a program; essentially, it's a self-contained unit combining data and functionality, acting as a blueprint for how something can behave in a system.
 
+**Examples**
+
+class Book {
+private:
+    float price;
+    int pages;
+    int year;
+    string author;
+    string isbn;
+    string title;
+public:
+    // Constructors
+    // Usage showed multiple constructors with differing values, I'm implementing only two:
+    Book();
+    Book(float , int , int , string ,string, string);
+
+    // Getters and Setters
+    float getPrice();
+    int getPages();
+    int getYear();
+    string getAuthor();
+    string getISBN();
+    string getTitle();
+    void setPrice(float);
+    void setPages(int);
+    void setYear(int);
+    void setAuthor(string);
+    void setISBN(string);
+    void setTitle(string);
+};
+
 # Instance Variables
 **Definition**
 
