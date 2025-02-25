@@ -7,7 +7,8 @@ An object is a fundamental building block that represents a real-world entity wi
 
 **Examples**
 
-`class Book {
+`
+class Book {
 private:
     float price;
     int pages;
@@ -34,7 +35,8 @@ public:
     void setAuthor(string);
     void setISBN(string);
     void setTitle(string);
-};`
+};
+`
 
 # Instance Variables
 **Definition**
