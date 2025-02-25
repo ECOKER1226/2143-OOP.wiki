@@ -1,15 +1,15 @@
 # Polymorphism
-**Definition**
+## Definition
 
 Polymorphism refers to changing the behavior of a class by overloading or overriding methods from a class higher in the hierarchy to change the behavior of that higher class. Basically this means we can alter the behavior or adapt the behavior of a data type based on the context in which its used.
 
 # Inheritance
-**Definition**
+## Definition
 
 Inheritance refers to defining a set of classes in a hierarchical manner so that as we move down the hierarchy the classes below can re-use the data and methods from the classes above. And by adding or changing things in a small way we can quickly change the behavior of a lower class without lots of effort or code.
 
 # Encapsulation
-**Definition**
+## Definition
 
 Encapsulation refers to the packaging of data and methods together in the same construct which allows us to hide some of the inner goings on from the world.
 
