@@ -14,7 +14,7 @@ Inheritance refers to defining a set of classes in a hierarchical manner so that
 
 ## Examples
 
-<img src="" width="120">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/inheritance2.png" width="120">
 
 # Encapsulation
 ## Definition
@@ -23,9 +23,13 @@ Encapsulation refers to the packaging of data and methods together in the same c
 
 ## Examples
 
-<img src="" width="120">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20221207132325/ecapsulation_in_cpp.png" width="120">
 
 # Resources & References
-[GeeksforGeeks](https://www.geeksforgeeks.org/understanding-encapsulation-inheritance-polymorphism-abstraction-in-oops/)
+[GeeksforGeeks: Polymorphism, Inheritance, Encapsulation](https://www.geeksforgeeks.org/understanding-encapsulation-inheritance-polymorphism-abstraction-in-oops/)
 
 [GeeksforGeeks: Polymorphism](https://www.geeksforgeeks.org/cpp-polymorphism/)
+
+[GeeksforGeeks: Inheritance](https://www.geeksforgeeks.org/what-is-inheritance-1/)
+
+[GeeksforGeeks: Encapsulation](https://www.geeksforgeeks.org/encapsulation-in-cpp/)
