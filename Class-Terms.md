@@ -8,6 +8,7 @@ An object is a fundamental building block that represents a real-world entity wi
 **Examples**
 
 class Book {
+
 private:
     float price;
     int pages;
