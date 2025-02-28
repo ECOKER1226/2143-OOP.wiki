@@ -9,6 +9,8 @@ File I/O (Input/Output) refers to the process of reading data from or writing da
 
 ## Definition
 
+A collection is a data structure that holds a group of objects together, allowing you to manage them as a single unit, while an iterator is an object that provides a way to access and traverse through the elements of a collection one by one, without exposing the underlying data structure of the collection itself; essentially, an iterator acts like a pointer that moves through the collection's elements sequentially. 
+
 ## Examples
 
 # Generics and Templates
@@ -21,5 +23,7 @@ Generics and templates both refer to a programming technique that allows you to 
 
 # Resources & References
 [Learn Microsoft: File I/O](https://learn.microsoft.com/en-us/dotnet/standard/io/)
+
+[Geeksforgeeks: Iterators](https://www.geeksforgeeks.org/iterators-c-stl/)
 
 [Learn Microsoft: Generics and Templates](https://learn.microsoft.com/en-us/cpp/extensions/generics-and-templates-visual-cpp?view=msvc-170)
