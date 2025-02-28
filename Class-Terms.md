@@ -118,6 +118,8 @@ public:
 
 An instance variable is a variable that is specific to each object of a class. Instance variables are created when a class is defined. Each object has its own copy of the instance variables. Instance variables are private to each instance. Instance variables represent the state of an object. Instance variables can have different values for different instances of the class.
 
+## Examples
+
 # Member Variables
 ## Definition
 
