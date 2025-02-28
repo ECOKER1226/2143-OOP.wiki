@@ -3,5 +3,23 @@
 
 File I/O (Input/Output) refers to the process of reading data from or writing data to a file on a computer's storage system, often achieved through dedicated object classes that encapsulate file operations like opening, reading, writing, and closing, allowing for a structured and manageable way to interact with persistent data on disk, treating files as objects with methods to access and manipulate their content.
 
+## Examples
+
+# Collections and Iterators
+
+## Definition
+
+## Examples
+
+# Generics and Templates
+
+## Definition
+
+Generics and templates both refer to a programming technique that allows you to write code that can operate on different data types by using placeholder type parameters, which are then replaced with concrete types at compile time, enabling code reuse and type safety across various data types; in most languages, generics is the more commonly used term, while templates is often specifically associated with C++ implementation of this feature. 
+
+## Examples
+
 # Resources & References
-[Learn Microsoft](https://learn.microsoft.com/en-us/dotnet/standard/io/)
+[Learn Microsoft: File I/O](https://learn.microsoft.com/en-us/dotnet/standard/io/)
+
+[Learn Microsoft: Generics and Templates](https://learn.microsoft.com/en-us/cpp/extensions/generics-and-templates-visual-cpp?view=msvc-170)
