@@ -123,10 +123,14 @@ An instance variable is a variable that is specific to each object of a class. I
 
 A member variable refers to a variable declared within a class, meaning it is associated with each object created from that class and stores data specific to that individual object; essentially, it's an attribute that holds data unique to each instance of the class, accessible by the class's methods to manipulate and retrieve information.
 
+## Examples
+
 # Class Variables
 ## Definition
 
 A class variable refers to attributes that are simply variables of a class. They can be used like any other variable in that they are set when the class is created and can be updated by either method within the class or elsewhere in the main part of the program. These variables are shared among all instances of the class, and changing this variable will affect all instances of the class.
+
+## Examples
 
 # Resources & References
 [Brilliant](https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.)
