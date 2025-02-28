@@ -5,6 +5,6 @@ A smart pointer is a class that wraps a raw pointer, automatically managing the 
 
 ## Examples
 
-## Resources & References
+# Resources & References
 
 [Learn Microsoft](https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp?view=msvc-170)
