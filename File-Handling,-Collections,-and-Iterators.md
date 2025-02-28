@@ -24,6 +24,6 @@ Generics and templates both refer to a programming technique that allows you to 
 # Resources & References
 [Learn Microsoft: File I/O](https://learn.microsoft.com/en-us/dotnet/standard/io/)
 
-[Geeksforgeeks: Iterators](https://www.geeksforgeeks.org/iterators-c-stl/)
+[GeeksforGeeks: Iterators](https://www.geeksforgeeks.org/iterators-c-stl/)
 
 [Learn Microsoft: Generics and Templates](https://learn.microsoft.com/en-us/cpp/extensions/generics-and-templates-visual-cpp?view=msvc-170)
