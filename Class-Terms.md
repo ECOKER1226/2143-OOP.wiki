@@ -135,4 +135,4 @@ A class variable refers to attributes that are simply variables of a class. They
 ## Examples
 
 # Resources & References
-[Brilliant](https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.)
+[Brilliant: Classes](https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.)
