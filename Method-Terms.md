@@ -20,4 +20,4 @@ A constructor is a special method that is automatically called when a new object
 ## Examples
 
 # Resources & References
-[Brilliant](https://brilliant.org/wiki/methods-oop/)
+[Brilliant: Methods](https://brilliant.org/wiki/methods-oop/)
