@@ -1,7 +1,7 @@
 # Access Modifiers (Public, Private, Protected)
 ## Definition
 
-Access Modifiers (Access Specifiers) are keywords that are used in OOP (object-oriented programming) in order to specify the accessibility of the methods, classes, constructors, and other members of the class. Public is the most permissive access modifier, allowing any class to access a member. Private is the most restrictive access modifier, only allowing a member to be accessed within its own class. Protected allows a member to be accessed within its own package and by subclasses.
+Access Modifiers (Access Specifiers) are keywords that are used in order to specify the accessibility of the methods, classes, constructors, and other members of the class. Public is the most permissive access modifier, allowing any class to access a member. Private is the most restrictive access modifier, only allowing a member to be accessed within its own class. Protected allows a member to be accessed within its own package and by subclasses.
 
 ## Examples
 
