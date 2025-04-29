@@ -19,6 +19,13 @@ Delegation refers to one object (the delegator) forwarding a method call to anot
 
 ## Examples
 
+# Cohesion and Coupling
+## Definition
+
+Cohesion refers to the degree to which elements within a module or class are related and focused on a single, well-defined purpose. Coupling, on the other hand, refers to the degree of interdependence between different modules or classes.
+
+## Examples
+
 # Encapsulation vs Information Hiding
 ## Definition
 
@@ -30,5 +37,7 @@ Encapsulation refers to the practice of bundling data and methods together withi
 [GeeksforGeeks: Composition vs Aggregation](https://www.geeksforgeeks.org/association-composition-aggregation-java/)
 
 [GeeksforGeeks: Delegation](https://www.geeksforgeeks.org/object-delegation-in-cpp/)
+
+[GeeksforGeeks: Cohesion and Coupling](https://www.geeksforgeeks.org/software-engineering-coupling-and-cohesion/)
 
 [Simplilearn: Encapsulation vs Information Hiding](https://www.simplilearn.com/tutorials/cpp-tutorial/data-hiding-in-cpp#:~:text=The%20main%20difference%20between%20data,hiding%20is%20considered%20data%20encapsulation.)
