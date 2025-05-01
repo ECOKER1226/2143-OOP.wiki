@@ -212,6 +212,20 @@ Multiple inheritance allows a class to inherit from multiple parent classes, thu
 
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/diamondproblem.png" width="480">
 
+# Abstract Classes and Methods
+## Definition
+
+Abstract classes and methods are used to define general blueprints for other classes. An abstract class cannot be instantiated directly, but it can be extended by other classes, which must provide concrete implementations for its abstract methods. Abstract methods, on the other hand, are declared within abstract classes without any implementation details, forcing subclasses to provide their own concrete implementations.
+
+## Examples
+
+# Interfaces
+## Definition
+
+An interface is a contract that defines a set of methods that a class must implement. It specifies what a class should do, without specifying how it should do it, promoting flexibility and loose coupling.
+
+## Examples
+
 # Resources & References
 [Brilliant: Classes](https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.)
 
@@ -228,3 +242,7 @@ Multiple inheritance allows a class to inherit from multiple parent classes, thu
 [Pluralsight: Overloading](https://www.pluralsight.com/resources/blog/guides/overload-methods-invoking-overload-methods-csharp#:~:text=overloading%20in%20C%23.-,Overloading,of%20arguments%20is%20method%20overloading.)
 
 [GeeksforGeeks: Multiple Inheritance](https://www.geeksforgeeks.org/multiple-inheritance-in-c/)
+
+[GeeksforGeeks: Abstract Classes and Methods](https://www.geeksforgeeks.org/abstract-classes-in-java/)
+
+[GeeksforGeeks: Interfaces](https://www.geeksforgeeks.org/interfaces-in-java/)
