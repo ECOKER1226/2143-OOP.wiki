@@ -203,6 +203,15 @@ Operator overloading is a feature that allows the same operator symbol to be use
 
 ## Examples
 
+# Multiple Inheritance
+## Definition
+
+Multiple inheritance allows a class to inherit from multiple parent classes, thus inheriting properties and behaviors from all of them. This contrasts with single inheritance, where a class can only inherit from one parent. While powerful, multiple inheritance can introduce complexities, particularly regarding ambiguity when multiple parent classes have methods with the same name. The diamond problem The diamond problem occurs when two superclasses of a class have a common base class. For example, in the following diagram, the TA class gets two copies of all attributes of Person class, this causes ambiguities.
+
+## Examples
+
+<img src="![image](https://github.com/user-attachments/assets/db2a3295-725e-4573-a384-9b943848fcd7)" width="480">
+
 # Resources & References
 [Brilliant: Classes](https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.)
 
@@ -217,3 +226,5 @@ Operator overloading is a feature that allows the same operator symbol to be use
 [GeeksforGeeks: Encapsulation](https://www.geeksforgeeks.org/encapsulation-in-cpp/)
 
 [Pluralsight: Overloading](https://www.pluralsight.com/resources/blog/guides/overload-methods-invoking-overload-methods-csharp#:~:text=overloading%20in%20C%23.-,Overloading,of%20arguments%20is%20method%20overloading.)
+
+[GeeksforGeeks: Multiple Inheritance](https://www.geeksforgeeks.org/multiple-inheritance-in-c/)
