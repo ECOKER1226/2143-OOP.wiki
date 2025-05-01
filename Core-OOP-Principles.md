@@ -210,7 +210,7 @@ Multiple inheritance allows a class to inherit from multiple parent classes, thu
 
 ## Examples
 
-<img src="(https://media.geeksforgeeks.org/wp-content/uploads/diamondproblem.png)" width="480">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/diamondproblem.png" width="480">
 
 # Resources & References
 [Brilliant: Classes](https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.)
