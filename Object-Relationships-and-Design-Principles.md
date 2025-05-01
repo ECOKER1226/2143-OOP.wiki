@@ -33,6 +33,41 @@ Encapsulation refers to the practice of bundling data and methods together withi
 
 ## Examples
 
+# Separation of Concerns (SoC)
+## Definition
+
+Separation of Concerns (SoC) is a design principle that emphasizes separating different functionalities or responsibilities into distinct and independent modules or components. This helps to make code more modular, maintainable, and easier to understand.
+
+## Examples
+
+# Dependency Injection
+## Definition
+
+Dependency injection is a design pattern that promotes loose coupling by allowing classes to receive their dependencies from an external source rather than creating them internally. This improves modularity, testability, and maintainability by decoupling objects from their specific implementations.
+
+## Examples
+
+# Message Passing
+## Definition
+
+Message passing refers to the way objects interact and communicate with each other by sending and receiving messages. These messages, often in the form of method calls, trigger specific actions or modifications within the recipient object. Essentially, it's a mechanism for objects to request services from other objects, leading to the exchange of information and the execution of actions.
+
+# Examples
+
+# Mixin Classes
+## Definition
+
+Mixin classes are special classes that provide functionality to other classes, but are not meant to be instantiated on their own. They are typically used for code reuse and to avoid the complexities of multiple inheritance. Mixins offer a way to include methods and properties from one class into another without inheriting from it, acting as a "partial" class.
+
+# Examples
+
+# Type Hinting and Type Safety in OOP
+## Definition
+
+Type hinting involves adding explicit annotations to your code to specify the expected data types of variables, function parameters, and return values. Type safety refers to the degree to which a programming language prevents type errors – situations where operations are performed on incompatible data types, leading to unexpected behavior.
+
+# Examples
+
 # Resources & References
 [GeeksforGeeks: Composition vs Aggregation](https://www.geeksforgeeks.org/association-composition-aggregation-java/)
 
@@ -41,3 +76,11 @@ Encapsulation refers to the practice of bundling data and methods together withi
 [GeeksforGeeks: Cohesion and Coupling](https://www.geeksforgeeks.org/software-engineering-coupling-and-cohesion/)
 
 [Simplilearn: Encapsulation vs Information Hiding](https://www.simplilearn.com/tutorials/cpp-tutorial/data-hiding-in-cpp#:~:text=The%20main%20difference%20between%20data,hiding%20is%20considered%20data%20encapsulation.)
+
+[GeeksforGeeks: Separation of Concerns (SoC)](https://www.geeksforgeeks.org/separation-of-concerns-soc/)
+
+[TechTarget: Dependency Injection](https://www.techtarget.com/searchapparchitecture/definition/dependency-injection#:~:text=Dependency%20injection%20is%20a%20technique,carry%20out%20its%20intended%20function.)
+
+[GeeksforGeeks: Message Passing](https://www.geeksforgeeks.org/message-passing-in-java/)
+
+[Dagster: Type Hinting](https://dagster.io/blog/python-type-hinting)
