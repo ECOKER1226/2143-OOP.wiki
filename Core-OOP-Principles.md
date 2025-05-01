@@ -226,6 +226,13 @@ An interface is a contract that defines a set of methods that a class must imple
 
 ## Examples
 
+# Virtual Functions (V-Table and Dynamic Dispatch)
+## Definition
+
+Virtual functions and dynamic dispatch are key features in object-oriented programming that enable runtime polymorphism. This mechanism allows a program to call the correct version of an overridden function in a hierarchy of classes, even when the object is referenced through a base class pointer or reference. The virtual function table (vtable) and dynamic dispatch are the mechanisms that implement this behavior.
+
+## Examples
+
 # Resources & References
 [Brilliant: Classes](https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.)
 
