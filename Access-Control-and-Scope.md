@@ -18,6 +18,17 @@ A friend refers to a function or another class that is granted special access to
 
 ## Examples
 
+public class Geeks {
+    public static void main(String[] args) {
+        
+        // Define a constant variable PI
+        final double PI = 3.14159;
+
+        // Print the value of PI
+        System.out.println("Value of PI: " + PI);
+    }
+}
+
 # Namespace and Scope in OOP
 ## Definition
 A namespace is a collection of unique names used to identify objects within a program, acting as a logical grouping to prevent naming conflicts, while scope defines the region of code where a specific name (from a namespace) is accessible and can be used, essentially determining the visibility of variables and functions within a program. 
