@@ -118,42 +118,30 @@ public:
 
 An instance variable is a variable that is specific to each object of a class. Instance variables are created when a class is defined. Each object has its own copy of the instance variables. Instance variables are private to each instance. Instance variables represent the state of an object. Instance variables can have different values for different instances of the class.
 
-## Examples
-
 # Member Variables
 ## Definition
 
 A member variable refers to a variable declared within a class, meaning it is associated with each object created from that class and stores data specific to that individual object; essentially, it's an attribute that holds data unique to each instance of the class, accessible by the class's methods to manipulate and retrieve information.
-
-## Examples
 
 # Class Variables
 ## Definition
 
 A class variable refers to attributes that are simply variables of a class. They can be used like any other variable in that they are set when the class is created and can be updated by either method within the class or elsewhere in the main part of the program. These variables are shared among all instances of the class, and changing this variable will affect all instances of the class.
 
-## Examples
-
 # Methods
 ## Definition
 
 A method is the equivalent of a function in object-oriented programming. A noun is to a verb what a variable is to a method — the methods are the actions that perform operations on a variable. A method accepts parameters as arguments, manipulates these, and then produces an output when the method is called on an object. Methods are similar to functions, but methods are also classified according to their purpose in the class design. In classes, variables are called attributes, so methods often operate on attributes.
-
-## Examples
 
 # Static Methods and Variables
 ## Definition
 
 A static method is a method that belongs to a class itself, rather than to an individual object of that class, meaning it can be called directly using the class name without creating an instance while a static variable is a variable that is shared by all instances of a class, meaning there's only one copy of that variable regardless of how many objects are created from the class; both are accessed using the class name, not an object reference.
 
-## Examples
-
 # Constructors & Destructors
 ## Definition
 
 A constructor is a special method that is automatically called when a new object of a class is created, allowing for initialization of the object's attributes, while a destructor is another special method that is automatically invoked when an object is destroyed, typically used to perform clean-up tasks like releasing memory before the object is removed from memory.
-
-## Examples
 
 # Polymorphism
 ## Definition
@@ -187,21 +175,15 @@ Encapsulation refers to the packaging of data and methods together in the same c
 
 Overloading refers to the ability to define multiple methods with the same name within a class, but with different parameter lists (number or type of arguments), allowing the same method name to perform different operations depending on the input provided; essentially, it's a way to create flexibility by using the same method name for similar operations with varying parameters. 
 
-## Examples
-
 # Method Overloading
 ## Definition
 
 Method overloading refers to the ability to define multiple methods with the same name within a class, but with different parameter lists (number or types of arguments), allowing the same method name to perform different operations depending on the input data provided; essentially, it's a way to create multiple versions of a method with distinct signatures, enabling flexibility in how the method is used. 
 
-## Examples
-
 # Operator Overloading
 ## Definition
 
 Operator overloading is a feature that allows the same operator symbol to be used for multiple operations. It's a type of polymorphism, which means that different operators can have different implementations depending on their arguments. 
-
-## Examples
 
 # Multiple Inheritance
 ## Definition
@@ -217,21 +199,15 @@ Multiple inheritance allows a class to inherit from multiple parent classes, thu
 
 Abstract classes and methods are used to define general blueprints for other classes. An abstract class cannot be instantiated directly, but it can be extended by other classes, which must provide concrete implementations for its abstract methods. Abstract methods, on the other hand, are declared within abstract classes without any implementation details, forcing subclasses to provide their own concrete implementations.
 
-## Examples
-
 # Interfaces
 ## Definition
 
 An interface is a contract that defines a set of methods that a class must implement. It specifies what a class should do, without specifying how it should do it, promoting flexibility and loose coupling.
 
-## Examples
-
 # Virtual Functions (V-Table and Dynamic Dispatch)
 ## Definition
 
 Virtual functions and dynamic dispatch are key features in object-oriented programming that enable runtime polymorphism. This mechanism allows a program to call the correct version of an overridden function in a hierarchy of classes, even when the object is referenced through a base class pointer or reference. The virtual function table (vtable) and dynamic dispatch are the mechanisms that implement this behavior.
-
-## Examples
 
 # Resources & References
 [Brilliant: Classes](https://brilliant.org/wiki/classes-oop/#:~:text=In%20object%2Doriented%20programming%2C%20a%20class%20is%20a,defines%20a%20nature%20of%20a%20future%20object.)
