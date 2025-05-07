@@ -10,28 +10,20 @@ UML (Unified Modeling Language) diagrams are a standard way to visually represen
 
 Use case diagrams are a type of UML (Unified Modeling Language) diagram that visually represent the interactions between actors (users or external systems) and a system to achieve specific goals. They focus on what the system does from a user's perspective, not how it does it.
 
-## Examples
-
 # Class Diagrams
 ## Definition
 
 A class diagram is a diagram that visually represents the structure of a system by showing its classes, their attributes, operations (or methods), and the relationships between them. It's a static representation of a system, focusing on the structure rather than the dynamic behavior. Class diagrams are a fundamental tool in OOP, used to design and document software systems.
-
-## Examples
 
 # Sequence Diagrams
 ## Definition
 
 Sequence diagrams visually represent the interactions between objects in a system over time. They depict the sequence of messages exchanged between objects, illustrating the flow of events and helping to clarify system behavior and design.
 
-## Examples
-
 # State Diagrams
 ## Definition
 
 State diagrams, also known as state machine diagrams, are a type of UML diagram that visually represent the different states an object can be in and how it transitions between those states. They are particularly useful in object-oriented programming (OOP) for illustrating the behavior of a single object or a system as a whole.
-
-## Examples
 
 # Resources & References
 [GeeksforGeeks: UML Diagrams and Modeling](https://www.geeksforgeeks.org/unified-modeling-language-uml-object-diagrams/)
