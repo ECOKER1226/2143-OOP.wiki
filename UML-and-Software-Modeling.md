@@ -7,6 +7,16 @@ UML (Unified Modeling Language) diagrams are a standard way to visually represen
 
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240130113507/Object-Diagram-Notations-222.jpg" width="480">
 
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240130175717/An-object-diagram-using-a-link-and-3-objects---(2).webp" width="480">
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240130175800/An-object-diagram-using-a-dependency-An-object-diagram-using-a-dependency--(1).webp" width="480">
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240130175934/An-object-diagram-using-association---(1).webp" width="480">
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240130180049/An-object-diagram-using-aggregation---(2).webp" width="480">
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240130180115/An-object-diagram-using-composition----(1).webp" width="480">
+
 # Use Case Diagrams
 ## Definition
 
