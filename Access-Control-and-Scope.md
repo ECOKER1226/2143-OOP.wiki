@@ -25,8 +25,6 @@ A namespace is a collection of unique names used to identify objects within a pr
 ## Examples
 
 # Resources & References
-[toppr: Access Modifiers](https://www.toppr.com/guides/computer-science/introduction-to-c/data-types-variables-and-constants/access-modifiers/#:~:text=Access%20Modifiers%20(Access%20Specifiers)%20are,that%20are%20used%20in%20programs.)
-
 [GeeksforGeeks: Final](https://www.geeksforgeeks.org/final-keyword-in-java/)
 
 [Learn Microsoft: Friends](https://learn.microsoft.com/en-us/cpp/cpp/friend-cpp?view=msvc-170)
