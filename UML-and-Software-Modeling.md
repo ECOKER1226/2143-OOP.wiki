@@ -5,7 +5,7 @@ UML (Unified Modeling Language) diagrams are a standard way to visually represen
 
 ## Examples
 
-<img src="https://media.geeksforgeeks.org/wp-content/uploads/20200703160531/Polymorphism-in-CPP.png" width="480">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240130113507/Object-Diagram-Notations-222.jpg" width="480">
 
 # Use Case Diagrams
 ## Definition
