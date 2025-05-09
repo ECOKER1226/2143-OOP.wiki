@@ -10,7 +10,16 @@ A Final class is a class that cannot be subclassed, meaning no new class can inh
 ## Examples
 
 ```
+public class Geeks {
+    public static void main(String[] args) {
+        
+        // Define a constant variable PI
+        final double PI = 3.14159;
 
+        // Print the value of PI
+        System.out.println("Value of PI: " + PI);
+    }
+}
 ```
 
 # Friends (C++ Specific)
