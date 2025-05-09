@@ -8,6 +8,10 @@ Object relationships define how classes and objects interact and depend on each 
 
 Composition is a stronger form of aggregation, meaning that when a whole object is destroyed, its part objects are also destroyed, whereas in aggregation, the part objects can exist independently of the whole object; essentially, composition signifies a more tightly coupled part-of relationship, while aggregation represents a looser has-a relationship between objects.
 
+## Examples
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/diamondproblem.png" width="480">
+
 # Delegation
 ## Definition
 
