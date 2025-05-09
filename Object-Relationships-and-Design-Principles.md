@@ -372,7 +372,7 @@ Mixin classes are special classes that provide functionality to other classes, b
 Type hinting involves adding explicit annotations to your code to specify the expected data types of variables, function parameters, and return values. Type safety refers to the degree to which a programming language prevents type errors – situations where operations are performed on incompatible data types, leading to unexpected behavior.
 
 # Resources & References
-[GeeksforGeeks: Composition vs Aggregation](https://www.geeksforgeeks.org/association-composition-aggregation-java/)
+[GeeksforGeeks: Object Relationships (Association, Aggregation, Composition)](https://www.geeksforgeeks.org/association-composition-aggregation-java/)
 
 [GeeksforGeeks: Delegation](https://www.geeksforgeeks.org/object-delegation-in-cpp/)
 
