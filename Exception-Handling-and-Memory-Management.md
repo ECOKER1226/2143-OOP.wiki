@@ -3,6 +3,13 @@
 
 Exception handling allows you to gracefully manage errors and unexpected situations during program execution, improving code robustness and readability by separating error handling logic from the main program flow. 
 
+## Examples
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20250411180615892273/cpp-exception-hierarchy.png" width="480">
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20250403101542612150/try_and_catch.webp" width="480">
+
+
 # Memory Management (Garbage Collection, Pointers)
 ## Definition
 
