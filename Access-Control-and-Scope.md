@@ -5,7 +5,11 @@ Access Modifiers (Access Specifiers) are keywords that are used in order to spec
 
 # Final Classes and Methods
 ## Definition
-A Final class is a class that cannot be subclassed, meaning no new class can inherit from it, and a final method is a method within a class that cannot be overridden by subclasses, essentially locking its behavior and preventing modification in derived classes; both are declared using the final keyword to enforce this restriction. 
+A Final class is a class that cannot be subclassed, meaning no new class can inherit from it, and a final method is a method within a class that cannot be overridden by subclasses, essentially locking its behavior and preventing modification in derived classes; both are declared using the final keyword to enforce this restriction.
+
+## Examples
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240319123045/FinalkeywordinJava-copy.webp" width="480">
 
 # Friends (C++ Specific)
 ## Definition
