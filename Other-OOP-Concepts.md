@@ -13,6 +13,10 @@ The Prototype Pattern is a creational design pattern that allows you to create n
 
 A static class and a singleton are distinct ways of ensuring that a class has only one instance. A static class is a class where all members (methods and variables) are declared as static, meaning they belong to the class itself rather than an instance of the class. A singleton, on the other hand, is a design pattern that guarantees a single instance of a class and provides a global point of access to that instance.
 
+## Examples
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20250411180615892273/cpp-exception-hierarchy.png" width="480">
+
 ```
 // Java Program to illustrate Difference Between
 // Singleton Pattern vs Static Class.
