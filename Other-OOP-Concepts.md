@@ -15,7 +15,7 @@ A static class and a singleton are distinct ways of ensuring that a class has on
 
 ## Examples
 
-<img src="https://media.geeksforgeeks.org/wp-content/uploads/20250411180615892273/cpp-exception-hierarchy.png" width="480">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20210325173448/Singleton.png" width="480">
 
 ```
 // Java Program to illustrate Difference Between
