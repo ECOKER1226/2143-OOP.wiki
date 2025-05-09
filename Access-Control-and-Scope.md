@@ -9,6 +9,8 @@ A Final class is a class that cannot be subclassed, meaning no new class can inh
 
 ## Examples
 
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20240319123045/FinalkeywordinJava-copy.webp" width="480">
+
 ```
 public class Geeks {
     public static void main(String[] args) {
